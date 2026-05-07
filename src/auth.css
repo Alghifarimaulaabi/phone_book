@@ -1,0 +1,399 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.wrap-login {
+    max-width: 300px;
+    max-height: auto;
+    padding: 50px 20px;
+    border-radius: 10px;
+    background-color: #EFD2B0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.j-l {
+    text-align: center;
+}
+
+input {
+    padding: 8px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+}
+
+.nav-user {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    background-color: gray;   
+}
+
+/* =========================================
+   AUTH.CSS — Login & Register
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+}
+
+/* ---- Layout dua kolom ---- */
+.auth-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---- Panel kiri (dekorasi biru) ---- */
+.auth-panel {
+    width: 420px;
+    flex-shrink: 0;
+    background: #1e293b;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 40px;
+}
+
+.panel-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.panel-logo {
+    font-size: 48px;
+    margin-bottom: 24px;
+}
+
+.panel-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 16px;
+    color: #f8fafc;
+}
+
+.panel-content p {
+    font-size: 15px;
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* Dekorasi lingkaran */
+.panel-circles {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(59, 130, 246, 0.12);
+}
+
+.c1 { width: 300px; height: 300px; bottom: -80px; right: -80px; }
+.c2 { width: 200px; height: 200px; top: -40px; right: 40px; background: rgba(139, 92, 246, 0.1); }
+.c3 { width: 120px; height: 120px; bottom: 120px; left: -30px; background: rgba(16, 185, 129, 0.1); }
+
+/* ---- Panel kanan (form) ---- */
+.auth-form-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 40px;
+    position: relative;
+}
+
+/* Tombol kembali */
+.back-link {
+    position: absolute;
+    top: 28px;
+    left: 40px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #3b82f6;
+}
+
+/* Kotak form */
+.auth-box {
+    width: 100%;
+    max-width: 400px;
+}
+
+.auth-box h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.auth-sub {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+/* Alert error / sukses */
+.auth-alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.auth-alert-sukses {
+    background: #dcfce7;
+    color: #166534;
+    border-color: #bbf7d0;
+}
+
+/* Form fields */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.field-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.field-group input {
+    padding: 11px 14px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #1e293b;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    background: #fff;
+}
+
+.field-group input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.12);
+}
+
+.field-group input::placeholder {
+    color: #cbd5e1;
+}
+
+/* Tombol submit */
+.auth-btn {
+    margin-top: 4px;
+    padding: 12px;
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.35);
+}
+
+.auth-btn:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(59, 130, 246, 0.4);
+}
+
+.auth-btn:active {
+    transform: translateY(0);
+}
+
+/* Link switch halaman */
+.auth-switch {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 14px;
+    color: #64748b;
+}
+
+.auth-switch a {
+    color: #3b82f6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   TAMBAHAN UNTUK manajemen_user.php
+   ========================================= */
+
+/* Label section */
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #64748b;
+    margin-bottom: 12px;
+}
+
+.dot-label {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.dot-orange { background: #f97316; }
+.dot-blue   { background: #3b82f6; }
+
+/* Badge status */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-pending-status {
+    background: #fff7ed;
+    color: #c2410c;
+    border: 1px solid #fed7aa;
+}
+
+.badge-aktif {
+    background: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+.badge-ditolak {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Badge jumlah pending di header */
+.badge-pending {
+    background: #f97316;
+    color: #fff;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(249, 115, 22, 0.4); }
+    50%       { box-shadow: 0 0 0 6px rgba(249, 115, 22, 0); }
+}
+
+/* Tombol setuju & tolak */
+.btn-setuju {
+    background: #dcfce7;
+    color: #166534;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    margin-right: 6px;
+    transition: all 0.2s;
+}
+
+.btn-setuju:hover {
+    background: #bbf7d0;
+    transform: translateY(-1px);
+}
+
+.btn-tolak-btn {
+    background: #fff1f2;
+    color: #e11d48;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+.btn-tolak-btn:hover {
+    background: #ffe4e6;
+    transform: translateY(-1px);
+}
+
+/* Kolom aksi lebar */
+.col-aksi-lebar {
+    width: 200px;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .auth-panel { display: none; }
+    .auth-form-side { padding: 32px 24px; }
+    .back-link { left: 24px; }
+}

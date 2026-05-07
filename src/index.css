@@ -1,0 +1,621 @@
+/* =========================================
+   INDEX.CSS — Halaman utama user (Phonebook)
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #f0f4f8;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+/* =========================================
+   NAVBAR
+   ========================================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    height: 64px;
+    background: #1e293b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-icon {
+    font-size: 22px;
+}
+
+.nav-brand h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #f8fafc;
+    letter-spacing: 0.3px;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.nav-greeting {
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+.nav-greeting strong {
+    color: #e2e8f0;
+}
+
+.btn-logout {
+    padding: 7px 18px;
+    background: transparent;
+    color: #f87171;
+    border: 1.5px solid #f87171;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.btn-logout:hover {
+    background: #f87171;
+    color: #fff;
+}
+
+.btn-login {
+    padding: 7px 20px;
+    background: #3b82f6;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4);
+}
+
+.btn-login:hover {
+    background: #2563eb;
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+.hero {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 56px 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #f8fafc;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #94a3b8;
+    line-height: 1.6;
+}
+
+/* Dekorasi lingkaran hero */
+.hero-decoration { position: absolute; inset: 0; z-index: 1; }
+
+.hero-circle {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.hc1 {
+    width: 320px;
+    height: 320px;
+    right: -60px;
+    top: -80px;
+    background: rgba(59, 130, 246, 0.08);
+}
+
+.hc2 {
+    width: 200px;
+    height: 200px;
+    right: 180px;
+    bottom: -60px;
+    background: rgba(139, 92, 246, 0.08);
+}
+
+/* =========================================
+   KONTEN UTAMA
+   ========================================= */
+.page-container {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 36px 24px 60px;
+}
+
+/* Meta info atas tabel */
+.kontak-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.meta-count {
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+.meta-hint {
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* =========================================
+   TABEL
+   ========================================= */
+.tabel-wrapper {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.07);
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+thead tr {
+    background: #f8fafc;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+thead th {
+    padding: 14px 18px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #64748b;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    transition: background 0.15s;
+}
+
+tbody tr:last-child { border-bottom: none; }
+
+tbody tr:hover { background: #f8fafc; }
+
+tbody td {
+    padding: 14px 18px;
+    color: #334155;
+    vertical-align: middle;
+}
+
+.col-no {
+    width: 56px;
+    text-align: center;
+    color: #94a3b8 !important;
+    font-weight: 600;
+}
+
+.col-foto {
+    width: 64px;
+    text-align: center;
+}
+
+.col-aksi-user {
+    width: 140px;
+    text-align: center;
+}
+
+.nama-kontak {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.kosong {
+    text-align: center;
+    color: #94a3b8;
+    padding: 48px !important;
+    font-style: italic;
+}
+
+/* Foto di tabel */
+.foto-tabel {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e2e8f0;
+}
+
+.foto-placeholder {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Tombol detail */
+.btn-detail {
+    background: #eff6ff;
+    color: #2563eb;
+    border: none;
+    border-radius: 7px;
+    padding: 7px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s;
+}
+
+.btn-detail:hover {
+    background: #dbeafe;
+    transform: translateY(-1px);
+}
+
+/* Link login dulu */
+.btn-detail-lock {
+    font-size: 13px;
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-detail-lock:hover {
+    color: #3b82f6;
+}
+
+/* =========================================
+   MODAL OVERLAY (shared)
+   ========================================= */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(4px);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.2s ease;
+}
+
+.modal-overlay.aktif {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(28px); opacity: 0; }
+    to   { transform: translateY(0);    opacity: 1; }
+}
+
+/* =========================================
+   MODAL DETAIL KONTAK
+   ========================================= */
+.modal-detail {
+    background: #fff;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 360px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.2);
+    animation: slideUp 0.25s ease;
+    overflow: hidden;
+    position: relative;
+    text-align: center;
+    padding-bottom: 28px;
+}
+
+/* Tombol close pojok kanan */
+.modal-close-detail {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: #f1f5f9;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 18px;
+    color: #64748b;
+    cursor: pointer;
+    line-height: 1;
+    transition: all 0.15s;
+    z-index: 2;
+}
+
+.modal-close-detail:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+/* Foto area */
+.detail-foto-wrap {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 40px 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+#detail-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255,255,255,0.2);
+}
+
+.detail-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid rgba(255,255,255,0.15);
+}
+
+/* Info nama & HP */
+.detail-info {
+    padding: 0 28px;
+    margin-bottom: 24px;
+}
+
+.detail-info h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 12px;
+}
+
+.detail-row {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-size: 14px;
+    color: #334155;
+    font-weight: 500;
+}
+
+.detail-icon {
+    font-size: 16px;
+}
+
+/* Tombol tutup */
+.btn-tutup-detail {
+    background: #3b82f6;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 36px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.35);
+}
+
+.btn-tutup-detail:hover {
+    background: #2563eb;
+}
+
+/* =========================================
+   MODAL LOGOUT
+   ========================================= */
+.modal-logout {
+    background: #fff;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 340px;
+    box-shadow: 0 24px 64px rgba(0,0,0,0.2);
+    animation: slideUp 0.25s ease;
+    padding: 36px 28px;
+    text-align: center;
+}
+
+.logout-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.modal-logout h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.modal-logout p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.logout-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.btn-batal-logout {
+    flex: 1;
+    padding: 10px;
+    background: #f1f5f9;
+    color: #475569;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s;
+}
+
+.btn-batal-logout:hover {
+    background: #e2e8f0;
+}
+
+.btn-konfirm-logout {
+    flex: 1;
+    padding: 10px;
+    background: #e11d48;
+    color: #fff;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(225, 29, 72, 0.3);
+}
+
+.btn-konfirm-logout:hover {
+    background: #be123c;
+}
+
+  /* Popup Custom untuk Belum Login */
+    .popup-not-login {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        z-index: 9999;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    .popup-not-login.aktif {
+        display: flex;
+    }
+    
+    .popup-container {
+        background: white;
+        border-radius: 16px;
+        padding: 24px;
+        width: 90%;
+        max-width: 380px;
+        text-align: center;
+        box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        animation: popupMasuk 0.3s ease-out;
+    }
+    
+    @keyframes popupMasuk {
+        from {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+        to {
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+    
+    .popup-icon {
+        font-size: 56px;
+        margin-bottom: 16px;
+    }
+    
+    .popup-container h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: #1e293b;
+    }
+    
+    .popup-container p {
+        font-size: 15px;
+        color: #64748b;
+        margin-bottom: 24px;
+        line-height: 1.5;
+    }
+    
+    .popup-tutup-btn {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+        color: white;
+        border: none;
+        padding: 10px 28px;
+        border-radius: 40px;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+    
+    .popup-tutup-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 12px rgba(59, 130, 246, 0.3);
+    }
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+@media (max-width: 600px) {
+    .navbar { padding: 0 20px; }
+    .hero   { padding: 40px 20px; }
+    .hero-content h1 { font-size: 26px; }
+    .page-container  { padding: 24px 16px 48px; }
+    .nav-greeting    { display: none; }
+}
